@@ -1,3 +1,5 @@
+// Hand-in program for the Quote the Launch bounty: it copies POST.json,
+// which names the public X post that is the real entry, to the output dir.
 import { copyFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
